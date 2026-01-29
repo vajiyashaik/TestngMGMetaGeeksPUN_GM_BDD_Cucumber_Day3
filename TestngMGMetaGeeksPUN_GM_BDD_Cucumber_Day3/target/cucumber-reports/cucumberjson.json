@@ -1,0 +1,98 @@
+[
+  {
+    "line": 20,
+    "elements": [
+      {
+        "line": 21,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 1738100300,
+              "status": "passed"
+            },
+            "line": 22,
+            "name": "the user must be in chrome browser",
+            "match": {
+              "location": "StepDef_cucumberio.Testcase001_Documentation.presetup()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-01-27T10:07:54.446Z",
+        "line": 25,
+        "name": "Verify the Documentation",
+        "description": "",
+        "id": "cucumber.io-documentation-page-testing;verify-the-documentation",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 2263329000,
+              "status": "passed"
+            },
+            "line": 26,
+            "name": "The user is in cucumberio home page",
+            "match": {
+              "location": "StepDef_cucumberio.Testcase001_Documentation.The_user_is_in_cucumberio_home_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 105516700,
+              "status": "passed"
+            },
+            "line": 28,
+            "name": "The user clicks on Documentation link",
+            "match": {
+              "location": "StepDef_cucumberio.Testcase001_Documentation.The_user_clicks_on_Documentation_link()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 776454200,
+              "status": "passed"
+            },
+            "line": 30,
+            "name": "The user can view the page content with what is cucumber",
+            "match": {
+              "location": "StepDef_cucumberio.Testcase001_Documentation.The_user_can_view_the_page_content_with_what_is_cucumber()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@tag"
+          },
+          {
+            "name": "@tag1"
+          }
+        ]
+      }
+    ],
+    "name": "cucumber.io documentation page testing",
+    "description": "",
+    "id": "cucumber.io-documentation-page-testing",
+    "keyword": "Feature",
+    "uri": "file:src/test/java/CucumberFeatures/documentation_test1.feature",
+    "tags": [
+      {
+        "name": "@tag",
+        "type": "Tag",
+        "location": {
+          "line": 19,
+          "column": 1
+        }
+      }
+    ]
+  }
+]
